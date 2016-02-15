@@ -1,4 +1,3 @@
-
 this function will accept one parameters and return information related by entered parameters.
 
 ##Usage
