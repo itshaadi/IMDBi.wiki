@@ -38,7 +38,7 @@ create an image tag if poster exists (use in post loop)
 ```php
 <?php
 if( imdbi_check('poster') ){
- ?> <img src="<?php imdbi('poster') ?>" alt="<?php the_title(); ?>"> <?php
+ ?> <img src="<?php echo imdbi('poster') ?>" alt="<?php the_title(); ?>"> <?php
  }
 ?>
 ```
