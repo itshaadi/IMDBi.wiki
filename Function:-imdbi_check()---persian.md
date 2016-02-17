@@ -35,13 +35,15 @@
 ##مثال ها
 اضافه کردن تصویر در صورت موجود بودن پوستر
 <br/>
-``` 
+```php
+<?php
 if( imdbi_check('poster') ){
  ?> <img src="<?php imdbi('poster') ?>" alt="<?php the_title(); ?>"> <?php
  }
+?>
 ```
 بررسی موجود بودن شناسه ای ام دی بی
-```
+```php
   if( imdbi_check('imdbid') ){
     //درصورت موجود بودن این دستور اجرا می شود
   }
