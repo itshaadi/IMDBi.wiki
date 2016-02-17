@@ -1,6 +1,6 @@
 ![Banner 720x250](http://up.vbiran.ir/uploads/28106145555976142631_banner-720x250.jpg)
 <br/><br/>
-**IMDBi** is a wordpress plugin to receive movie/series information using omdbapi(http://www.omdbapi.com) which provides information from Imdb
+**IMDBi** is a wordpress plugin to receive movie/series information using omdbapi(http://www.omdbapi.com) which provides information from Imdb.
  **[Function Reference](https://github.com/iazami/imdbi/wiki/Function-Reference)**
 
 ### Features
