@@ -32,7 +32,3 @@ To translate the plugin:
 1. Fork the repository
 2. Translate strings with poEdit or anyother software you want.
 3. Send a pull request
-
-
-## Issues
-Follow [GitHub issue tracker](https://github.com/iazami/imdbi/issues)
