@@ -2,7 +2,7 @@ this function will accept one parameters and return information related by enter
 
 ##Usage
 in post loop
-`<?php imdbi($meta_name); ?>`
+`<?php echo imdbi($meta_name); ?>`
 
 ##Parameters
 **$meta_name**
