@@ -33,4 +33,4 @@ in post loop
 * poster
 
 ##Example
-`<?php imdbi('title'); ?>`
+`<?php echo imdbi('title'); ?>`
