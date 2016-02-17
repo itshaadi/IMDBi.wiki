@@ -1,4 +1,6 @@
 ```php
+<?php if( imdbi_check('imdbid') ): ?>
+
 				<div class="imdbi-poster">
 				<img src="<?php echo imdbi('poster'); ?>" alt="<?php the_title(); ?>">
 				</div>
