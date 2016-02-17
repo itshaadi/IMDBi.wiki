@@ -3,7 +3,7 @@
 ##کاربرد
 از این تابع در حلقه پست ها استفاده کنید
 <br/>
-`<?php imdbi($meta_name); ?>`
+`<?php echo imdbi($meta_name); ?>`
 
 ##پارامتر ها
 **$meta_name**
@@ -34,4 +34,4 @@
 * poster - پوستر
 
 ##مثال ها
-`<?php imdbi('title'); ?>`
+`<?php echo imdbi('title'); ?>`
