@@ -35,17 +35,21 @@ in post loop
 ##Example
 create an image tag if poster exists (use in post loop)
 <br/>
-``` 
+```php
+<?php
 if( imdbi_check('poster') ){
  ?> <img src="<?php imdbi('poster') ?>" alt="<?php the_title(); ?>"> <?php
  }
+?>
 ```
 if imdbid exists do something, else do something instead (use in post loop) 
-```
+```php
+<?php
   if( imdbi_check('imdbid') ){
     //do something
   }
   else{
     // do something else
   }
+?>
 ```
