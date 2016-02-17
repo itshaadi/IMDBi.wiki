@@ -4,6 +4,7 @@
 				<div class="imdbi-poster">
 				<img src="<?php echo imdbi('poster'); ?>" alt="<?php the_title(); ?>">
 				</div>
+
 				<div class="imdbi-items">
 					<ul>
 					<?php if( imdbi_check('imdbrating') ): ?>
