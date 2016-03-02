@@ -1,7 +1,7 @@
 ### Preview
 ![Sample Card](http://up.vbiran.ir/uploads/12920145695931540037_preview.PNG)
 
-### IMDBi Grid System
+### IMDBi Grid System (Responsive)
 paste the following code into style.css
 ```css
 
