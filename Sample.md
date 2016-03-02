@@ -1,3 +1,5 @@
+see also: [Sample Card](https://github.com/iazami/IMDBi/wiki/Sample-Card)
+
 ```php
 <?php if( imdbi_check('imdbid') ): ?>
 
