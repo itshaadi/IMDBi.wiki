@@ -1,4 +1,8 @@
-### 2.0.0-beta (current):
+### 2.0.0 (current):
+* Fixes [#2](https://github.com/iazami/IMDBi/issues/2): using cURL in case that url-fopen was not enabled.
+* new: implement an option to activate/deactivate automatic poster download.
+
+### 2.0.0-beta:
 * new: refactor entire source code
 * new: plugin is now available in both english and persian.
 * new: improving meta box UI.
