@@ -1,6 +1,6 @@
 ### 2.0.3 (current):
-Fix: Unclickable Tabs #6
-New: Spanish Translation (es_ES, es_MX)
+* Fix: Unclickable Tabs #6
+* New: Spanish Translation (es_ES, es_MX)
 
 
 ### 2.0.2:
